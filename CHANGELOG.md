@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/sunya9/workers-gate/compare/v0.3.3...v0.3.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Bump jose from 6.2.18 to 6.2.19 ([#51](https://github.com/sunya9/workers-gate/issues/51)) ([f1457b7](https://github.com/sunya9/workers-gate/commit/f1457b7d74dd1d026e94b2843f9a29b43f2ae32b))
+
 ## [0.3.3](https://github.com/sunya9/workers-gate/compare/v0.3.2...v0.3.3) (2026-12-01)
 
 
